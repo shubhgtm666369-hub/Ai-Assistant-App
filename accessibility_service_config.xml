@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  res/xml/accessibility_service_config.xml
+  Place this file in: <project>/res/xml/accessibility_service_config.xml
+  Referenced by the <service> entry in AndroidManifest.xml
+-->
+<accessibility-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:description="@string/accessibility_service_description"
+
+    <!-- Which events to listen for (all windows, all event types) -->
+    android:accessibilityEventTypes="typeAllMask"
+
+    <!-- Target all packages -->
+    android:packageNames=""
+
+    <!-- Feedback type: generic -->
+    android:accessibilityFeedbackType="feedbackGeneric"
+
+    <!-- Retrieve window content so we can read screen text -->
+    android:accessibilityFlags="flagRetrieveInteractiveWindowContent|flagReportViewIds"
+
+    <!-- Notification timeout (ms) -->
+    android:notificationTimeout="100"
+
+    <!-- Allow the service to perform gestures -->
+    android:canPerformGestures="true"
+/>
